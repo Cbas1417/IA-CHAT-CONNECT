@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (data.status === 'success') {
                 addMessage(data.response, 'ai');
             } else {
-                addMessage('Lo siento, hubo un error procesando tu solicitud.', 'ai');
+                addMessage(data.message || 'Lo siento, hubo un error procesando tu solicitud.', 'ai');
             }
         } catch (error) {
             indicator.remove();
