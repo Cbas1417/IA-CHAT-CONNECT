@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - Futuro en Rojo & Negro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <span>AI.Sistemas Expertos</span>
+            </div>
+            <nav class="nav-menu">
+                <div class="nav-item active"><i class="fas fa-comment-dots"></i> Chat</div>
+                <div class="nav-item"><i class="fas fa-history"></i> Historial</div>
+                <div class="nav-item"><i class="fas fa-cog"></i> Ajustes</div>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Status: <span class="status-online">Online</span></p>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-wrapper">
+            <header class="chat-header">
+                <h1>Asistente Inteligente</h1>
+                <p>Potenciado por Next-Gen AI</p>
+            </header>
+
+            <div id="chat-messages" class="chat-messages">
+                <!-- Mensaje de bienvenida -->
+                <div class="message ai">
+                    <div class="message-content">
+                        ¡Bienvenido! Soy tu asistente de IA personalizado. ¿Cómo puedo ayudarte hoy?
+                    </div>
+                    <span class="message-time">11:08 AM</span>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <form id="chat-form" class="chat-form">
+                    <input type="text" id="user-input" placeholder="Escribe tu mensaje aquí..." autocomplete="off">
+                    <button type="submit" id="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
